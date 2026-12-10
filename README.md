@@ -9,7 +9,7 @@ La definición completa está en [`SKILL.md`](SKILL.md).
 ## Instalación
 
 ```bash
-git clone https://github.com/UNI2-Microcredito/pr-evidence.git ~/.claude/skills/pr-evidence
+git clone https://github.com/mathewsls1106/pr-evidence.git ~/.claude/skills/pr-evidence
 ```
 
 Para actualizar:
